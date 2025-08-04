@@ -1,0 +1,174 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  color: #333;
+  background-color: #fff;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 10%;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ff5c5c;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+}
+
+.sign-in {
+  background-color: orange;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px 10%;
+}
+
+.hero-text {
+  max-width: 50%;
+}
+
+.hero-text h1 {
+  font-size: 36px;
+}
+
+.highlight {
+  color: orange;
+}
+
+.btn-primary {
+  margin-top: 20px;
+  padding: 12px 20px;
+  background-color: orange;
+  border: none;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.hero-img img {
+  width: 350px;
+}
+
+.stay-home {
+  display: flex;
+  padding: 50px 10%;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #f9f9f9;
+}
+
+.stay-img img {
+  width: 300px;
+}
+
+.stay-text {
+  max-width: 50%;
+}
+
+.btn-secondary {
+  margin-top: 20px;
+  padding: 10px 16px;
+  background-color: #ff5c5c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.top-food {
+  padding: 50px 10%;
+  text-align: center;
+}
+
+.food-list {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+.food-card {
+  width: 30%;
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.food-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.btn-tag {
+  background-color: orange;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+
+.app-download {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px 10%;
+  background-color: #fdf3eb;
+}
+
+.app-img img {
+  width: 300px;
+}
+
+.subscribe {
+  background-color: #ff784b;
+  color: white;
+  padding: 40px 10%;
+  text-align: center;
+}
+
+.subscribe form {
+  margin-top: 20px;
+}
+
+.subscribe input {
+  padding: 12px;
+  width: 300px;
+  border: none;
+  border-radius: 5px;
+}
+
+.subscribe button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  margin-left: 10px;
+  background-color: white;
+  color: #ff5c5c;
+  cursor: pointer;
+}
